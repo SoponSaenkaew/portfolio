@@ -10,6 +10,7 @@
         body { font-family: 'Inter', sans-serif; }
         .gradient-text {
             background: linear-gradient(90deg, #3b82f6, #06b6d4);
+            background-clip: text;
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -52,23 +53,71 @@
     <section class="py-20 bg-gray-800/50">
         <div class="max-w-6xl mx-auto px-6 text-center">
             <h2 class="text-3xl font-bold mb-12">My Tech Stack</h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-                <div class="p-6 bg-gray-900 rounded-xl">
-                    <i class="fa-brands fa-php text-4xl text-blue-400 mb-4"></i>
-                    <p>Laravel</p>
+            
+            <!-- ปรับ Grid ให้รองรับไอเทมจำนวนมาก โดยใช้ Gap ที่พอเหมาะ -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 lg:gap-6">
+                
+                <!-- [1] WebGPU - ไฮไลต์พิเศษ -->
+                <div class="p-6 bg-gray-900 rounded-2xl border border-transparent hover:border-yellow-400 transition-all duration-300 shadow-lg group">
+                    <i class="fa-solid fa-cube text-4xl text-yellow-400 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="font-bold text-gray-200">WebGPU</p>
+                    <p class="text-[10px] text-yellow-500/70 mt-1 uppercase tracking-widest">Graphics</p>
                 </div>
-                <div class="p-6 bg-gray-900 rounded-xl">
-                    <i class="fa-brands fa-golang text-4xl text-cyan-400 mb-4"></i>
-                    <p>Go (Gin)</p>
+
+                <!-- [2] Laravel -->
+                <div class="p-6 bg-gray-900 rounded-2xl border border-transparent hover:border-blue-500 transition-all duration-300 shadow-lg group">
+                    <i class="fa-brands fa-php text-4xl text-blue-500 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="font-bold text-gray-200">Laravel</p>
                 </div>
-                <div class="p-6 bg-gray-900 rounded-xl">
-                    <i class="fa-brands fa-react text-4xl text-blue-300 mb-4"></i>
-                    <p>React / Inertia.js</p>
+
+                <!-- [3] Go (Gin) -->
+                <div class="p-6 bg-gray-900 rounded-2xl border border-transparent hover:border-cyan-400 transition-all duration-300 shadow-lg group">
+                    <i class="fa-brands fa-golang text-4xl text-cyan-400 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="font-bold text-gray-200">Go (Gin)</p>
                 </div>
-                <div class="p-6 bg-gray-900 rounded-xl">
-                    <i class="fa-brands fa-docker text-4xl text-blue-500 mb-4"></i>
-                    <p>Docker / WSL 2</p>
+
+                <!-- [4] React -->
+                <div class="p-6 bg-gray-900 rounded-2xl border border-transparent hover:border-blue-300 transition-all duration-300 shadow-lg group">
+                    <i class="fa-brands fa-react text-4xl text-blue-300 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="font-bold text-gray-200">React / Inertia</p>
                 </div>
+
+                <!-- [5] C / C++ -->
+                <div class="p-6 bg-gray-900 rounded-2xl border border-transparent hover:border-indigo-400 transition-all duration-300 shadow-lg group">
+                    <i class="fa-solid fa-code text-4xl text-indigo-400 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="font-bold text-gray-200">C / C++</p>
+                </div>
+
+                <!-- [6] PostgreSQL -->
+                <div class="p-6 bg-gray-900 rounded-2xl border border-transparent hover:border-indigo-500 transition-all duration-300 shadow-lg group">
+                    <i class="fa-solid fa-database text-4xl text-indigo-500 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="font-bold text-gray-200">PostgreSQL</p>
+                </div>
+
+                <!-- [7] Redis -->
+                <div class="p-6 bg-gray-900 rounded-2xl border border-transparent hover:border-red-500 transition-all duration-300 shadow-lg group">
+                    <i class="fa-solid fa-bolt text-4xl text-red-500 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="font-bold text-gray-200">Redis</p>
+                </div>
+
+                <!-- [8] ESP32 -->
+                <div class="p-6 bg-gray-900 rounded-2xl border border-transparent hover:border-orange-500 transition-all duration-300 shadow-lg group">
+                    <i class="fa-solid fa-microchip text-4xl text-orange-500 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="font-bold text-gray-200">ESP32 / IoT</p>
+                </div>
+
+                <!-- [9] Docker -->
+                <div class="p-6 bg-gray-900 rounded-2xl border border-transparent hover:border-blue-600 transition-all duration-300 shadow-lg group">
+                    <i class="fa-brands fa-docker text-4xl text-blue-600 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="font-bold text-gray-200">Docker</p>
+                </div>
+
+                <!-- [10] WSL 2 -->
+                <div class="p-6 bg-gray-900 rounded-2xl border border-transparent hover:border-green-500 transition-all duration-300 shadow-lg group">
+                    <i class="fa-solid fa-terminal text-4xl text-green-500 mb-4 group-hover:scale-110 transition"></i>
+                    <p class="font-bold text-gray-200">WSL 2</p>
+                </div>
+
             </div>
         </div>
     </section>
