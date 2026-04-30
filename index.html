@@ -1,11 +1,119 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="th">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Sopon Saenkaew | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #06b6d4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
 </head>
-<body>
-    
+<body class="bg-gray-900 text-gray-100">
+
+    <!-- Navigation -->
+    <nav class="p-6 flex justify-between items-center max-w-6xl mx-auto">
+        <div class="text-2xl font-bold gradient-text">SS.</div>
+        <div class="space-x-6">
+            <a href="#about" class="hover:text-blue-400 transition">About</a>
+            <a href="#projects" class="hover:text-blue-400 transition">Projects</a>
+            <a href="#contact" class="hover:text-blue-400 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="py-20 px-6 max-w-6xl mx-auto text-center md:text-left flex flex-col md:flex-row items-center">
+        <div class="md:w-2/3">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4">
+                <span class="gradient-text">Sopon Saenkaew</span>
+            </h1>
+            <p class="text-xl text-gray-400 mb-8 max-w-lg">
+                Computer Engineering Student & Full-stack Developer. 
+                หลงใหลในการสร้าง Backend ที่แข็งแกร่งและระบบ IoT ที่ช่วยแก้ปัญหาได้จริง
+            </p>
+            <div class="flex gap-4 justify-center md:justify-start">
+                <a href="#projects" class="bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg font-semibold transition">ดูผลงาน</a>
+                <a href="https://github.com/SoponSaenkaew" target="_blank" class="border border-gray-600 hover:border-blue-400 px-6 py-3 rounded-lg transition">GitHub</a>
+            </div>
+        </div>
+        <div class="md:w-1/3 mt-12 md:mt-0 flex justify-center">
+            <!-- ใส่รูปโปรไฟล์เท่ๆ ตรงนี้ได้เลยค่ะ -->
+            <div class="w-64 h-64 bg-gradient-to-tr from-blue-500 to-cyan-400 rounded-2xl rotate-3 hover:rotate-0 transition duration-300 shadow-2xl"></div>
+        </div>
+    </header>
+
+    <!-- Skills Section -->
+    <section class="py-20 bg-gray-800/50">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="text-3xl font-bold mb-12">My Tech Stack</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="p-6 bg-gray-900 rounded-xl">
+                    <i class="fa-brands fa-php text-4xl text-blue-400 mb-4"></i>
+                    <p>Laravel</p>
+                </div>
+                <div class="p-6 bg-gray-900 rounded-xl">
+                    <i class="fa-brands fa-golang text-4xl text-cyan-400 mb-4"></i>
+                    <p>Go (Gin)</p>
+                </div>
+                <div class="p-6 bg-gray-900 rounded-xl">
+                    <i class="fa-brands fa-react text-4xl text-blue-300 mb-4"></i>
+                    <p>React / Inertia.js</p>
+                </div>
+                <div class="p-6 bg-gray-900 rounded-xl">
+                    <i class="fa-brands fa-docker text-4xl text-blue-500 mb-4"></i>
+                    <p>Docker / WSL 2</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-bold mb-12 text-center">Featured Projects</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+            <!-- Project 1 -->
+            <div class="group bg-gray-800 rounded-2xl overflow-hidden border border-gray-700 hover:border-blue-500 transition">
+                <div class="h-48 bg-gray-700"></div> <!-- ใส่รูป Project Thumbnail -->
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">Mini Forum Platform</h3>
+                    <p class="text-gray-400 mb-4 text-sm">คอมมูนิตี้บอร์ดพัฒนาด้วย Laravel 11 และ React รองรับระบบ Real-time Notifications</p>
+                    <div class="flex gap-2">
+                        <span class="text-xs bg-blue-900 text-blue-200 px-2 py-1 rounded">Laravel</span>
+                        <span class="text-xs bg-cyan-900 text-cyan-200 px-2 py-1 rounded">React</span>
+                    </div>
+                </div>
+            </div>
+            <!-- Project 2 -->
+            <div class="group bg-gray-800 rounded-2xl overflow-hidden border border-gray-700 hover:border-blue-500 transition">
+                <div class="h-48 bg-gray-700"></div>
+                <div class="p-6">
+                    <h3 class="text-xl font-bold mb-2">IoT Fall Detection System</h3>
+                    <p class="text-gray-400 mb-4 text-sm">ระบบตรวจจับการล้มโดยใช้ mmWave Sensor และส่งแจ้งเตือนผ่าน Go Backend</p>
+                    <div class="flex gap-2">
+                        <span class="text-xs bg-green-900 text-green-200 px-2 py-1 rounded">Golang</span>
+                        <span class="text-xs bg-orange-900 text-orange-200 px-2 py-1 rounded">MQTT</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="py-12 border-t border-gray-800 text-center">
+        <p class="text-gray-500 mb-4">ติดต่อได้ที่</p>
+        <div class="flex justify-center gap-6 text-2xl">
+            <a href="https://github.com/SoponSaenkaew" target="_blank" class="hover:text-blue-400"><i class="fa-brands fa-github"></i></a>
+            <a href="mailto:soponsaenkaew@gmail.com" class="hover:text-blue-400"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.linkedin.com/in/sopon-saenkaew/" target="_blank" class="hover:text-blue-400"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+        <p class="mt-8 text-xs text-gray-600">© 2026 Built with HTML and Tailwind CSS</p>
+    </footer>
+
 </body>
 </html>
